@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/fido-privacy/static/css/main.e6c13ad2.css",
+    "main.js": "/fido-privacy/static/js/main.134be1e9.js",
+    "static/js/453.b6c0a7be.chunk.js": "/fido-privacy/static/js/453.b6c0a7be.chunk.js",
+    "index.html": "/fido-privacy/index.html",
+    "main.e6c13ad2.css.map": "/fido-privacy/static/css/main.e6c13ad2.css.map",
+    "main.134be1e9.js.map": "/fido-privacy/static/js/main.134be1e9.js.map",
+    "453.b6c0a7be.chunk.js.map": "/fido-privacy/static/js/453.b6c0a7be.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.134be1e9.js"
+  ]
+}
